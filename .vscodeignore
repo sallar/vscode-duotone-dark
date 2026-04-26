@@ -1,0 +1,7 @@
+.git/**
+.vscode/**
+src/**
+icon.svg
+prd.md
+*.vsix
+node_modules/**

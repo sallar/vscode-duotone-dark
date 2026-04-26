@@ -8,12 +8,13 @@
     "vscode": "^1.5.0"
   },
   "scripts": {
-    "build": "node ./src/build.js"
+    "build": "node ./src/build.js",
+    "package:vsix": "npm run build && npx @vscode/vsce package"
   },
   "categories": [
     "Themes"
   ],
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "galleryBanner": {
     "color": "#444C55",
     "theme": "dark"
@@ -23,27 +24,27 @@
       {
         "label": "DuoTone Dark Sea",
         "uiTheme": "vs-dark",
-        "path": "./themes/Sea.tmTheme"
+        "path": "./themes/Sea-color-theme.json"
       },
       {
         "label": "DuoTone Dark Space",
         "uiTheme": "vs-dark",
-        "path": "./themes/Space.tmTheme"
+        "path": "./themes/Space-color-theme.json"
       },
       {
         "label": "DuoTone Dark Forest",
         "uiTheme": "vs-dark",
-        "path": "./themes/Forest.tmTheme"
+        "path": "./themes/Forest-color-theme.json"
       },
       {
         "label": "DuoTone Dark Sky",
         "uiTheme": "vs-dark",
-        "path": "./themes/Sky.tmTheme"
+        "path": "./themes/Sky-color-theme.json"
       },
       {
         "label": "DuoTone Dark Earth",
         "uiTheme": "vs-dark",
-        "path": "./themes/Earth.tmTheme"
+        "path": "./themes/Earth-color-theme.json"
       }
     ]
   },

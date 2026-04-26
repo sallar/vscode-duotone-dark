@@ -1,1 +1,13 @@
 node_modules
+
+# macOS metadata
+.DS_Store
+
+# VS Code extension packaging output
+*.vsix
+
+# VS Code extension test host data
+.vscode-test/
+
+# Local planning document
+prd.md
