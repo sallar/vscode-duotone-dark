@@ -8,12 +8,13 @@
     "vscode": "^1.5.0"
   },
   "scripts": {
-    "build": "node ./src/build.js"
+    "build": "node ./src/build.js",
+    "package:vsix": "npm run build && npx @vscode/vsce package"
   },
   "categories": [
     "Themes"
   ],
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "galleryBanner": {
     "color": "#444C55",
     "theme": "dark"
